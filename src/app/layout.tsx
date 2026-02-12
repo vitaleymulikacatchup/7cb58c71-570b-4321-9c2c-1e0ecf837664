@@ -3,36 +3,23 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
-  variable: "--font-plus-jakarta-sans",
-  subsets: ["latin"],
+  variable: "--font-plus-jakarta-sans",  subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Kyka Coffee | Premium Specialty Coffee Roasters",
-  description: "Discover Kyka's hand-roasted specialty coffee from the world's finest origins. Ethically sourced, freshly roasted, delivered within 48 hours.",
-  keywords: "specialty coffee, coffee roasters, single origin, fair trade coffee, freshly roasted, artisan coffee",
-  metadataBase: new URL("https://kykacoffee.com"),
+  title: "Kyka Coffee | Premium Specialty Coffee Roasters",  description: "Discover Kyka's hand-roasted specialty coffee from the world's finest origins. Ethically sourced, freshly roasted, delivered within 48 hours.",  keywords: "specialty coffee, coffee roasters, single origin, fair trade coffee, freshly roasted, artisan coffee",  metadataBase: new URL("https://kykacoffee.com"),
   alternates: {
     canonical: "https://kykacoffee.com"
   },
   openGraph: {
-    title: "Kyka Coffee | Premium Specialty Coffee",
-    description: "Hand-roasted specialty coffee from ethical sources. Experience the perfect cup.",
-    url: "https://kykacoffee.com",
-    siteName: "Kyka Coffee",
-    type: "website",
-    images: [
+    title: "Kyka Coffee | Premium Specialty Coffee",    description: "Hand-roasted specialty coffee from ethical sources. Experience the perfect cup.",    url: "https://kykacoffee.com",    siteName: "Kyka Coffee",    type: "website",    images: [
       {
-        url: "https://img.b2bpic.net/free-photo/barista-work-coffee-shop_158595-2333.jpg",
-        alt: "Premium specialty coffee from Kyka"
+        url: "https://img.b2bpic.net/free-photo/barista-work-coffee-shop_158595-2333.jpg",        alt: "Premium specialty coffee from Kyka"
       }
     ]
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Kyka Coffee | Premium Specialty Coffee Roasters",
-    description: "Hand-roasted specialty coffee from the world's finest origins.",
-    images: ["https://img.b2bpic.net/free-photo/barista-work-coffee-shop_158595-2333.jpg"]
+    card: "summary_large_image",    title: "Kyka Coffee | Premium Specialty Coffee Roasters",    description: "Hand-roasted specialty coffee from the world's finest origins.",    images: ["https://img.b2bpic.net/free-photo/barista-work-coffee-shop_158595-2333.jpg"]
   },
   robots: {
     index: true,
